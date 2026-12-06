@@ -1,0 +1,7 @@
+<resources>
+    <!-- Black is "off" on the waveguide display, so everything not drawn stays see-through. -->
+    <style name="SliceTheme" parent="android:Theme.Black.NoTitleBar.Fullscreen">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+</resources>
